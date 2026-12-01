@@ -274,3 +274,4 @@ date,game_id,player_id,player,team,projected_minutes,minutes_p10,minutes_p90,min
 2026-12-01,401910075,5175737,Yaxel Lendeborg,GS,31.24,23.82,36.82,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
 2026-12-01,401910075,6430,Jimmy Butler III,GS,30.28,20.95,34.95,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
 2026-12-01,401910075,6589,Draymond Green,GS,26.41,17.63,33.63,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-01,401910075,4432174,Cam Thomas,UTAH,18.13,6.85,24.85,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
