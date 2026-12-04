@@ -1,2 +1,2 @@
 through_date_exclusive,verified_gp,mae,rmse,bias_pred_minus_actual,within_3_pct,within_5_pct,calibration_status
-2026-12-03,7059,5.242,6.732,0.089,36.27,57.6,TRACKING_OUT_OF_SAMPLE
+2026-12-04,7104,5.241,6.729,0.097,36.26,57.59,TRACKING_OUT_OF_SAMPLE
