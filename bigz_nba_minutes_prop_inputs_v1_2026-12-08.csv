@@ -1,0 +1,68 @@
+date,game_id,player_id,player,team,projected_minutes,minutes_p10,minutes_p90,minutes_stability,calibration_samples,calibration_status,usage_note
+2026-12-08,401937079,2490149,CJ McCollum,ATL,27.12,21.18,32.18,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,2578185,Dorian Finney-Smith,ATL,8.69,1.63,19.63,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,3078576,Derrick White,BOS,29.97,22.7,35.7,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,3146557,Jock Landale,ATL,14.61,2.99,19.99,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,3195,Mike Conley,BOS,11.3,2.62,20.62,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4065648,Jayson Tatum,BOS,34.99,29.11,38.11,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4065804,Sam Hauser,BOS,21.18,14.16,28.16,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4066354,Payton Pritchard,BOS,28.61,23.65,34.65,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4251,Paul George,BOS,30.62,23.69,36.69,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4277951,Luka Garza,BOS,11.13,2.91,16.91,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4278039,Nickeil Alexander-Walker,ATL,31.06,26.72,33.72,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4280151,Corey Kispert,ATL,13.58,6.73,17.73,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4351852,Mitchell Robinson,BOS,16.05,10.89,20.89,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4397020,Luguentz Dort,ATL,23.88,16.19,31.19,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4397183,Aaron Wiggins,ATL,23.75,19.1,31.1,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4397251,Ron Harper Jr.,BOS,7.21,0.75,11.75,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4397424,Neemias Queta,BOS,23.91,15.1,31.1,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4431680,Onyeka Okongwu,ATL,30.46,26.67,35.67,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4431714,Jalen Wilson,ATL,19.68,9.09,34.09,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4431941,RayJ Dennis,ATL,9.6,2.64,22.64,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4433188,Devin Carter,BOS,21.16,4.24,34.24,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4593841,Baylor Scheierman,BOS,16.78,10.94,21.94,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4683689,Jordan Walsh,BOS,13.55,3.9,19.9,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4701230,Jalen Johnson,ATL,33.93,28.19,38.19,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4702745,Amari Williams,BOS,5.4,0.83,12.83,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4712863,Mouhamed Gueye,ATL,10.61,3.85,17.85,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4869342,Dyson Daniels,ATL,32.39,26.6,37.6,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,4873201,Asa Newell,ATL,11.46,1.61,20.61,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,5106262,Zuby Ejiofor,ATL,13.65,4.79,18.79,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,5106283,Dillon Mitchell,BOS,11.74,0.91,26.91,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,5142621,Chris Cenac Jr.,BOS,8.01,0.6,15.6,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,5149077,Kingston Flemings,ATL,24.17,17.07,30.07,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937079,5175647,Hugo Gonzalez,BOS,13.09,4.78,22.78,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,2991070,Jerami Grant,MEM,22.05,12.29,27.29,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,3064560,Luke Kornet,SA,13.59,9.84,21.84,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,3134916,Jordan McLaughlin,SA,9.06,1.71,16.71,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4065733,Ty Jerome,MEM,27.35,22.24,32.24,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4066259,De'Aaron Fox,SA,29.73,21.7,34.7,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4395630,Devin Vassell,SA,30.95,22.71,37.71,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4395723,Keldon Johnson,SA,22.81,18.14,28.14,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4431785,Scotty Pippen Jr.,MEM,16.52,12.04,21.04,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4432810,Isaiah Stewart,MEM,16.31,8.96,20.96,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4433083,Cam Spencer,MEM,25.35,17.96,31.96,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4592479,Julian Champagnie,SA,27.79,20.67,34.67,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4593016,Quinten Post,MEM,10.31,0.89,18.89,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4594326,Kris Murray,MEM,18.28,1.55,30.55,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4595400,Olivier-Maxence Prosper,MEM,13.42,2.83,22.83,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4596528,Lawson Lovering,MEM,8.78,0.0,18.59,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4600663,Zach Edey,MEM,20.39,12.18,25.18,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4683934,Jahmai Mashack,MEM,15.72,2.71,29.71,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4684806,Taylor Hendricks,MEM,19.76,8.04,27.04,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4713010,David Jones Garcia,SA,5.72,0.65,13.65,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4781746,Javon Small,MEM,17.56,7.08,28.08,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4845367,Stephon Castle,SA,31.21,24.63,35.63,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,4903027,Cedric Coward,MEM,27.98,23.67,31.67,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5037871,Dylan Harper,SA,29.75,23.77,35.77,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5041935,Cameron Boozer,MEM,29.12,24.91,32.91,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5061568,Carter Bryant,SA,13.4,3.64,23.64,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5104157,Victor Wembanyama,SA,31.56,23.67,35.67,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5105337,Maliq Brown,SA,6.65,0.0,12.91,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5105550,GG Jackson,MEM,16.22,5.85,24.85,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5105809,Tarris Reed Jr.,SA,7.42,0.5,13.5,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5107968,Ja'Kobi Gillespie,SA,7.24,0.98,12.98,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5112087,Jaylen Wells,MEM,25.56,21.18,28.18,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,5231919,Karim Lopez,MEM,4.56,0.0,12.9,MEDIUM,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,6440,Tobias Harris,SA,31.29,22.71,38.71,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
+2026-12-08,401937080,6578,Harrison Barnes,SA,12.34,2.81,19.81,LOW,500,ROLLING_VERIFIED,Opt-in input; compare with original prop projected_minutes; do not multiply twice
