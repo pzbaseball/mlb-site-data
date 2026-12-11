@@ -1,0 +1,3 @@
+matchup,espn_game_id,game_date,prior_home_team,prior_away_team,prior_home_score,prior_away_score,h2h_home_ppg,h2h_away_ppg,home_adjustment,away_adjustment
+SA @ BOS,401810400,2026-01-11T01:00Z,BOS,SA,95.0,100.0,105.5,112.5,-0.31,-0.24
+SA @ BOS,401810797,2026-03-11T00:00Z,SA,BOS,125.0,116.0,105.5,112.5,-0.31,-0.24
