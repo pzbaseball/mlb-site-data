@@ -508,10 +508,6 @@ game_id,game_date,away_team,home_team,referee_1,referee_2,linesman_1,linesman_2,
 2026020507,2026-12-10,STL,UTA,Chris Schlenker,Brandon Schrader,Ryan Gibbons,Joe Mahon,AVAILABLE,ESPN,401892902,3.0,34.0
 2026020508,2026-12-10,NSH,VAN,Francois St. Laurent,Graham Skilliter,Brandon Gawryletz,Bevan Mills,AVAILABLE,ESPN,401892903,8.0,24.0
 2026020509,2026-12-10,WSH,SEA,Francis Charron,Jordan Samuels-Thomas,Travis Gawryletz,Kiel Murchison,AVAILABLE,ESPN,401892904,6.0,37.0
-2026020510,2026-12-11,NYR,DET,,,,,UNAVAILABLE,ESPN,401892905,,
-2026020511,2026-12-11,CGY,PHI,,,,,UNAVAILABLE,ESPN,401892906,,
-2026020512,2026-12-11,NYI,CAR,,,,,UNAVAILABLE,ESPN,401892907,,
-2026020513,2026-12-11,LAK,SJS,,,,,UNAVAILABLE,ESPN,401892908,,
 2026020514,2026-12-12,NJD,BOS,Riley Brace,Jean Hebert,Scott Cherrey,Shawn Oliver,AVAILABLE,ESPN,401892909,49.0,15.0
 2026020515,2026-12-12,MTL,CBJ,Carter Sandlak,Corey Syvret,James Tobias,Tyson Baker,AVAILABLE,ESPN,401892910,29.0,23.0
 2026020516,2026-12-12,PIT,TBL,Garrett Rank,Pierre Lambert,Tommy Hughes,Trent Knorr,AVAILABLE,ESPN,401892911,7.0,25.0
@@ -525,3 +521,7 @@ game_id,game_date,away_team,home_team,referee_1,referee_2,linesman_1,linesman_2,
 2026020524,2026-12-12,WSH,COL,Jordan Samuels-Thomas,Graham Skilliter,Ryan Gibbons,Bevan Mills,AVAILABLE,ESPN,401892919,37.0,24.0
 2026020525,2026-12-12,VAN,LAK,Wes McCauley,Brandon Schrader,Travis Gawryletz,Joe Mahon,AVAILABLE,ESPN,401892920,4.0,34.0
 2026020526,2026-12-12,NSH,SEA,Francois St. Laurent,Francis Charron,Kiel Murchison,Brandon Gawryletz,AVAILABLE,ESPN,401892921,8.0,6.0
+2026020510,2026-12-11,NYR,DET,Frederick L'Ecuyer,Stephen Hiff,David Brisebois,Dylan Blujus,AVAILABLE,ESPN,401892905,17.0,33.0
+2026020511,2026-12-11,CGY,PHI,Jon McIsaac,Morgan MacPhee,Ben O'Quinn,Ryan Jackson,AVAILABLE,ESPN,401892906,2.0,43.0
+2026020512,2026-12-11,NYI,CAR,Tom Chmielewski,Ben Betker,Andrew Smith,Julien Fournier,AVAILABLE,ESPN,401892907,18.0,42.0
+2026020513,2026-12-11,LAK,SJS,Francois St. Laurent,Francis Charron,Travis Gawryletz,Kiel Murchison,AVAILABLE,ESPN,401892908,8.0,6.0
