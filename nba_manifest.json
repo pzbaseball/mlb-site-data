@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:07:19.932104+00:00",
+  "generated_at": "2027-01-02T00:12:15.332033+00:00",
   "files": [
     "bigz_nba_assists_game_logs_v1_2026-10-20.csv",
     "bigz_nba_assists_game_logs_v1_2026-10-21.csv",
@@ -985,6 +985,7 @@
     "bigz_nba_points_game_logs_v1_2026-12-30.csv",
     "bigz_nba_points_game_logs_v1_2026-12-31.csv",
     "bigz_nba_points_game_logs_v1_2027-01-01.csv",
+    "bigz_nba_points_game_logs_v1_2027-01-02.csv",
     "bigz_nba_points_missing_projections_v1_2026-10-26.csv",
     "bigz_nba_points_missing_projections_v1_2026-10-27.csv",
     "bigz_nba_points_missing_projections_v1_2026-10-28.csv",
@@ -1049,6 +1050,7 @@
     "bigz_nba_points_missing_projections_v1_2026-12-30.csv",
     "bigz_nba_points_missing_projections_v1_2026-12-31.csv",
     "bigz_nba_points_missing_projections_v1_2027-01-01.csv",
+    "bigz_nba_points_missing_projections_v1_2027-01-02.csv",
     "bigz_nba_points_v1_2026-10-20.csv",
     "bigz_nba_points_v1_2026-10-21.csv",
     "bigz_nba_points_v1_2026-10-22.csv",
@@ -1119,6 +1121,7 @@
     "bigz_nba_points_v1_2026-12-30.csv",
     "bigz_nba_points_v1_2026-12-31.csv",
     "bigz_nba_points_v1_2027-01-01.csv",
+    "bigz_nba_points_v1_2027-01-02.csv",
     "bigz_nba_pr_v1_2026-10-20.csv",
     "bigz_nba_pr_v1_2026-10-21.csv",
     "bigz_nba_pr_v1_2026-10-22.csv",
