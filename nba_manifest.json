@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:13:48.713671+00:00",
+  "generated_at": "2027-01-02T00:15:22.614941+00:00",
   "files": [
     "bigz_nba_assists_game_logs_v1_2026-10-20.csv",
     "bigz_nba_assists_game_logs_v1_2026-10-21.csv",
@@ -71,6 +71,7 @@
     "bigz_nba_assists_game_logs_v1_2026-12-30.csv",
     "bigz_nba_assists_game_logs_v1_2026-12-31.csv",
     "bigz_nba_assists_game_logs_v1_2027-01-01.csv",
+    "bigz_nba_assists_game_logs_v1_2027-01-02.csv",
     "bigz_nba_assists_v1_2026-10-20.csv",
     "bigz_nba_assists_v1_2026-10-21.csv",
     "bigz_nba_assists_v1_2026-10-22.csv",
@@ -141,6 +142,7 @@
     "bigz_nba_assists_v1_2026-12-30.csv",
     "bigz_nba_assists_v1_2026-12-31.csv",
     "bigz_nba_assists_v1_2027-01-01.csv",
+    "bigz_nba_assists_v1_2027-01-02.csv",
     "bigz_nba_dd_v1_2026-10-20.csv",
     "bigz_nba_dd_v1_2026-10-21.csv",
     "bigz_nba_dd_v1_2026-10-22.csv",
